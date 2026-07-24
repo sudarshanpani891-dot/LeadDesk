@@ -1,37 +1,47 @@
-# LeadDesk Mini
+# 🚀 LeadDesk Mini
 
-LeadDesk Mini is a production-ready full-stack lead capture application built for the **Digital Heroes Full Stack Development Assignment**.
+A modern full-stack lead management application built for the **Digital Heroes Full Stack Development Assignment**.
 
-The application provides a public landing page where potential clients can submit their details and a secure admin dashboard where administrators can manage leads.
+LeadDesk Mini enables businesses to collect leads through a beautiful public landing page and manage them securely through an authenticated admin dashboard.
 
 ---
 
-## 🚀 Live Demo
+## 🌐 Live Demo
 
-**Landing Page:**  
-(Add your Vercel URL here)
+**Website:**  
+https://your-vercel-url.vercel.app
 
 **Admin Dashboard:**  
-(Add your Vercel URL)/admin
+https://your-vercel-url.vercel.app/admin
 
 ---
 
-## ✨ Features
+## 📂 GitHub Repository
 
-### Public Landing Page
-- Modern SaaS-style responsive UI
+https://github.com/sudarshanpani891-dot/LeadDesk
+
+---
+
+# ✨ Features
+
+## Public Landing Page
+
+- Modern and responsive SaaS-style UI
 - Hero section
 - Lead capture form
-- Client-side validation using React Hook Form & Zod
+- Client-side validation using React Hook Form + Zod
 - Server-side validation
-- Loading states
-- Success and error notifications
-- Stores leads in Supabase PostgreSQL
+- Loading indicators
+- Success & error toast notifications
+- Stores submitted leads in Supabase PostgreSQL
 
-### Admin Dashboard
+---
+
+## Admin Dashboard
+
 - Secure login using Supabase Authentication
 - Protected routes
-- Session persistence
+- Persistent user sessions
 - Dashboard statistics
 - Search leads by name or email
 - Filter leads by status
@@ -39,14 +49,15 @@ The application provides a public landing page where potential clients can submi
   - New
   - Contacted
   - Closed
-- Newest leads displayed first
-- Logout functionality
+- Latest leads displayed first
+- Secure logout
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Tech Stack
 
 ### Frontend
+
 - React
 - Vite
 - TypeScript
@@ -58,32 +69,34 @@ The application provides a public landing page where potential clients can submi
 - React Hot Toast
 
 ### Backend
+
 - Supabase
 - PostgreSQL
 - Supabase Authentication
 
 ### Deployment
+
 - Vercel
 
 ---
 
-## 📂 Project Structure
+# 📁 Project Structure
 
 ```
-LeadDesk/
+LeadDesk
 │
-├── public/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── hooks/
-│   ├── lib/
-│   ├── services/
-│   ├── types/
+├── public
+├── src
+│   ├── components
+│   ├── hooks
+│   ├── lib
+│   ├── pages
+│   ├── services
+│   ├── types
 │   ├── App.tsx
 │   └── main.tsx
 │
-├── supabase/
+├── supabase
 ├── .env.example
 ├── package.json
 └── README.md
@@ -91,7 +104,7 @@ LeadDesk/
 
 ---
 
-## 🗄 Database Schema
+# 🗄 Database Schema
 
 ### leads
 
@@ -106,7 +119,7 @@ LeadDesk/
 | created_at | Timestamp |
 | updated_at | Timestamp |
 
-Default Status:
+Default Status
 
 ```
 New
@@ -114,115 +127,136 @@ New
 
 ---
 
-## 🔐 Authentication
+# 🔐 Authentication
 
-The admin dashboard uses **Supabase Authentication**.
+The admin dashboard uses **Supabase Authentication** with:
 
-Features include:
-
-- Email/password login
-- Protected admin routes
-- Session persistence
-- Secure logout
-- Automatic redirect for unauthenticated users
+- Email & Password Login
+- Protected Routes
+- Session Persistence
+- Secure Logout
+- Automatic Redirection for Unauthorized Users
 
 ---
 
-## ⚙ Environment Variables
+# ⚙ Environment Variables
 
 Create a `.env` file in the project root.
 
-```
+```env
 VITE_SUPABASE_URL=your_supabase_url
 VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 ```
 
 ---
 
-## 💻 Installation
+# 💻 Getting Started
 
-Clone the repository:
+### Clone the Repository
 
 ```bash
 git clone https://github.com/sudarshanpani891-dot/LeadDesk.git
 ```
 
-Move into the project:
+### Navigate into the Project
 
 ```bash
 cd LeadDesk
 ```
 
-Install dependencies:
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-Run the development server:
+### Start Development Server
 
 ```bash
 npm run dev
 ```
 
+The application will be available at:
+
+```
+http://localhost:5173
+```
+
 ---
 
-## 🚀 Deployment
+# 🚀 Deployment
 
-This project is deployed using **Vercel**.
+This project is deployed on **Vercel**.
 
-Deployment Steps:
+Deployment Steps
 
 1. Push the project to GitHub.
 2. Import the repository into Vercel.
-3. Add the environment variables:
-   - VITE_SUPABASE_URL
-   - VITE_SUPABASE_ANON_KEY
-4. Deploy the application.
+3. Configure the following environment variables:
+
+```
+VITE_SUPABASE_URL
+VITE_SUPABASE_ANON_KEY
+```
+
+4. Deploy the project.
 
 ---
 
-## 📋 Admin Credentials
+# 🔑 Test Credentials
 
-Email:
+Use the following credentials to access the admin dashboard:
+
+Email
 
 ```
 your-admin-email@example.com
 ```
 
-Password:
+Password
 
 ```
 your-password
 ```
 
-Replace these with your test credentials before submission.
+> Replace these with your testing credentials before submission.
 
 ---
 
-## 🧪 Testing
+# 🧪 Testing
 
-The application has been tested for:
+The application has been manually tested for:
 
 - Lead submission
 - Form validation
 - Authentication
+- Protected routes
 - Search functionality
 - Status updates
+- Dashboard statistics
 - Responsive layout
-- Protected routes
+- Error handling
 
 ---
 
-## 🤖 AI Usage
+# 🤖 AI Usage
 
-AI tools were used to assist with project planning, code generation, debugging, and documentation. All generated code was reviewed, integrated, tested, and adapted to meet the assignment requirements.
+AI-assisted tools were used during the development process for brainstorming, implementation guidance, debugging, and documentation improvements. Every AI-generated suggestion was reviewed, modified where necessary, and thoroughly tested before being integrated into the final project.
 
 ---
 
-## 📄 Assignment Requirement
+# 📋 Assignment Compliance
 
-Every page contains the required footer:
+This project fulfills the Digital Heroes assignment requirements by including:
+
+- Public lead capture page
+- Secure admin dashboard
+- Authentication
+- Lead management
+- Search & filtering
+- Responsive design
+- Production deployment
+- Footer containing:
 
 > **Built for Digital Heroes Training Task**
 
@@ -232,15 +266,31 @@ https://digitalheroesco.com
 
 ---
 
-## 👨‍💻 Author
+# 📸 Screenshots
 
-**Sudarshan Pani**
-
-GitHub:
-https://github.com/sudarshanpani891-dot
+> Add screenshots of:
+>
+> - Landing Page
+> - Login Page
+> - Admin Dashboard
+> - Lead Management
 
 ---
 
-## 📜 License
+# 👨‍💻 Author
+
+**Sudarshan Pani**
+
+GitHub  
+https://github.com/sudarshanpani891-dot
+
+LinkedIn  
+(Add your LinkedIn profile)
+
+---
+
+# 📄 License
+
+This project was developed solely for the **Digital Heroes Full Stack Development Assignment** and is intended for educational and evaluation purposes.
 
 This project was created solely for the **Digital Heroes Full Stack Development Internship Assignment**.
