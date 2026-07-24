@@ -9,10 +9,10 @@ LeadDesk Mini enables businesses to collect leads through a beautiful public lan
 ## 🌐 Live Demo
 
 **Website:**  
-https://your-vercel-url.vercel.app
+[https://your-vercel-url.vercel.app](https://lead-desk-hazel.vercel.app/)
 
 **Admin Dashboard:**  
-https://your-vercel-url.vercel.app/admin
+[https://your-vercel-url.vercel.app/admin](https://vercel.com/looser3/lead-desk/GJwHDNFMLYkaqZ16y2GTycRY7kq9)
 
 ---
 
