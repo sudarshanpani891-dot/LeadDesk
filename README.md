@@ -270,10 +270,13 @@ https://digitalheroesco.com
 
 > Add screenshots of:
 >
-> - Landing Page
-> - Login Page
-> - Admin Dashboard
-> - Lead Management
+> - Landing Page<img width="1917" height="910" alt="image" src="https://github.com/user-attachments/assets/34fe284f-78d2-43ab-92c6-7e4224384162" />
+
+> - Login Page<img width="1918" height="912" alt="Screenshot 2026-07-24 224101" src="https://github.com/user-attachments/assets/d84a106a-6c9f-4807-b760-cac5b4ca8709" />
+
+
+> - Admin Dashboard<img width="1917" height="917" alt="image" src="https://github.com/user-attachments/assets/1f7dd4ae-f697-4fe0-ab24-95a929e766ae" />
+
 
 ---
 
